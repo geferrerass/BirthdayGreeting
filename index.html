@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#090c18"><meta name="description" content="A little universe created just to celebrate Jens."><title>A Universe for Jens</title>
+<link rel="stylesheet" href="style.css?v=17">
+<link rel="preload" as="image" href="assets/voyage-sky.png">
+<link rel="preload" as="image" href="assets/jens/101510.webp">
+<link rel="preload" as="image" href="assets/jens/101157.webp">
+<link rel="preload" as="image" href="assets/jens/101824.webp">
+<link rel="preload" as="image" href="assets/memory-voyage.png">
+<link rel="preload" as="image" href="assets/planet-atlas.png">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<header class="topbar">
+  <button class="brand" data-go="0" aria-label="Return to the beginning"><span class="brand-mark">✧</span><span>FOR JENS<span class="brand-sub">A BIRTHDAY UNIVERSE</span></span></button>
+  <button id="sound" class="icon-btn" aria-label="Play ambient music" aria-pressed="false"><span id="sound-icon">♩</span><span id="sound-label">Sound off</span></button>
+</header>
+<div class="constellation-nav" id="nav" aria-label="Chapters"></div>
+<main id="experience">
+<section class="scene hero active" id="scene-0" aria-labelledby="title-0">
+ <div class="hero-art"></div><div class="hero-shade"></div><div class="planet" aria-hidden="true"></div><div class="orbit orbit-a" aria-hidden="true"></div><div class="orbit orbit-b" aria-hidden="true"></div>
+ <div class="hero-content scene-content">
+  <p class="eyebrow"><span class="tiny-star">✦</span> <span class="hero-eyebrow-copy">A LITTLE CORNER OF THE UNIVERSE, FOR YOU</span></p>
+  <h1 id="title-0" tabindex="-1">In another universe,<br><em>I'd still celebrate you.</em></h1>
+  <div class="hero-identity"><p class="hero-name">JENS <span>·</span> HAPPY BIRTHDAY</p><span class="zodiac-tag"><span aria-hidden="true">♑</span> CAPRICORN</span></div>
+  <p class="intro">Of all the days in the endless sky, today reminds the world that you came into it. And that is worth celebrating.</p>
+  <button class="primary" data-next>Enter your universe <span aria-hidden="true">✧</span></button>
+  <p class="quiet">Take your time. There is no rush among the stars.</p>
+ </div>
+ <div class="hero-caption"><span class="tiny-star">✧</span> Somewhere in the cosmos, a light is yours.</div>
+</section>
+
+<section class="scene" id="scene-1" aria-labelledby="title-1" hidden>
+ <div class="chapter-content stars-chapter scene-content">
+   <div class="heading"><p class="eyebrow"><span class="zodiac-sign" aria-hidden="true">♑</span> THE CAPRICORN CONSTELLATION</p><h2 id="title-1" tabindex="-1">A sky full of <em>wishes.</em></h2><p>Seven lights in a constellation inspired by your sign. Touch each star and travel through your own little corner of the universe.</p></div>
+   <div class="star-map" id="star-map">
+     <canvas id="star-lines" aria-hidden="true"></canvas>
+     <div class="map-center" aria-hidden="true"><div class="map-orbit"></div><div class="map-center-glow capricorn-glyph">♑</div></div>
+     <div id="stars"></div>
+     <span class="map-label">CAPRICORN · JENS</span>
+   </div>
+   <p class="constellation-progress" id="wish-count" role="status">0 of 7 wishes discovered</p>
+   <button class="primary small" data-next>Travel a little further <span aria-hidden="true">✧</span></button>
+ </div>
+</section>
+
+<section class="scene photo-gallery-scene" id="scene-photo-gallery" aria-labelledby="title-photo-gallery" hidden>
+ <h2 class="visually-hidden" id="title-photo-gallery" tabindex="-1">A journey through your photographs</h2>
+ <div class="photo-gallery-pin">
+  <div class="photo-gallery-scenery" aria-hidden="true"></div>
+  <div class="photo-gallery-viewport" id="photo-gallery-viewport"><div class="photo-gallery-field" id="photo-gallery-field" aria-label="Jens's floating photographs"></div></div>
+  <div class="photo-gallery-footer">
+   <p>Scroll to travel deeper · Tap any photograph</p>
+   <button type="button" class="primary small" data-next>Some things stay with us <span aria-hidden="true">✧</span></button>
+  </div>
+ </div>
+ <div class="photo-gallery-scroll-space" aria-hidden="true"></div>
+</section>
+
+<section class="scene memory-scene" id="scene-2" aria-labelledby="title-2" hidden>
+ <div class="memory-atmosphere" aria-hidden="true"></div>
+ <div class="chapter-content scene-content memory-chapter">
+   <div class="heading"><p class="eyebrow">MOMENTS IN ORBIT</p><h2 id="title-2" tabindex="-1">Some things <em>stay with us.</em></h2><p>Not every meaningful moment has to last forever to have mattered.</p></div>
+   <div class="memory-stage" id="memory-stage" aria-label="Floating photographs">
+     <div class="memory-sparkles" id="memory-sparkles" aria-hidden="true"></div>
+     <div class="memory-plane" id="memory-plane">
+       <div class="memory-backframe" aria-hidden="true" style="--x:7%;--y:18%;--z:-170px;--size:104px;--rx:15deg;--ry:29deg;--rz:-18deg;--delay:.08s;--bob:-1.2s"><div class="memory-bob"><span class="photo-tile" data-photo="100709" aria-hidden="true"></span></div></div>
+       <div class="memory-backframe" aria-hidden="true" style="--x:22%;--y:79%;--z:-145px;--size:120px;--rx:-18deg;--ry:-18deg;--rz:12deg;--delay:.24s;--bob:-3.5s"><div class="memory-bob"><span class="photo-tile" data-photo="101704" aria-hidden="true"></span></div></div>
+       <div class="memory-backframe" aria-hidden="true" style="--x:36%;--y:7%;--z:-260px;--size:91px;--rx:20deg;--ry:-11deg;--rz:17deg;--delay:.36s;--bob:-2s"><div class="memory-bob"><span class="photo-tile" data-photo="100136" aria-hidden="true"></span></div></div>
+       <div class="memory-backframe" aria-hidden="true" style="--x:58%;--y:19%;--z:-320px;--size:91px;--rx:-13deg;--ry:30deg;--rz:-16deg;--delay:.52s;--bob:-4.4s"><div class="memory-bob"><span class="photo-tile" data-photo="100540" aria-hidden="true"></span></div></div>
+       <div class="memory-backframe" aria-hidden="true" style="--x:75%;--y:8%;--z:-155px;--size:105px;--rx:15deg;--ry:24deg;--rz:17deg;--delay:.17s;--bob:-.7s"><div class="memory-bob"><span class="photo-tile" data-photo="101549" aria-hidden="true"></span></div></div>
+       <div class="memory-backframe" aria-hidden="true" style="--x:92%;--y:32%;--z:-90px;--size:126px;--rx:-12deg;--ry:-22deg;--rz:-17deg;--delay:.41s;--bob:-2.7s"><div class="memory-bob"><span class="photo-tile" data-photo="100724" aria-hidden="true"></span></div></div>
+       <div class="memory-backframe" aria-hidden="true" style="--x:91%;--y:84%;--z:-180px;--size:101px;--rx:23deg;--ry:15deg;--rz:21deg;--delay:.12s;--bob:-4.9s"><div class="memory-bob"><span class="photo-tile" data-photo="101557" aria-hidden="true"></span></div></div>
+       <div class="memory-backframe" aria-hidden="true" style="--x:46%;--y:91%;--z:-215px;--size:92px;--rx:-15deg;--ry:-28deg;--rz:-18deg;--delay:.48s;--bob:-3.2s"><div class="memory-bob"><span class="photo-tile" data-photo="100516" aria-hidden="true"></span></div></div>
+       <div class="memory-backframe" aria-hidden="true" style="--x:6%;--y:66%;--z:-265px;--size:99px;--rx:11deg;--ry:24deg;--rz:9deg;--delay:.33s;--bob:-1.8s"><div class="memory-bob"><span class="photo-tile" data-photo="101437" aria-hidden="true"></span></div></div>
+       <div class="moment-frame moment-light" style="--x:24%;--y:45%;--z:70px;--rx:-7deg;--ry:15deg;--rz:-10deg;--delay:.25s;--bob:-1s">
+         <div class="memory-bob"><button class="moment-photo" data-memory="0" aria-label="Open Light"><span class="photo-tile" data-photo="101510" aria-hidden="true"></span><span class="moment-title">Light</span></button></div>
+       </div>
+       <div class="moment-frame moment-time" style="--x:50%;--y:59%;--z:110px;--rx:6deg;--ry:-5deg;--rz:5deg;--delay:.48s;--bob:-3s">
+         <div class="memory-bob"><button class="moment-photo" data-memory="1" aria-label="Open Time"><span class="photo-tile" data-photo="101157" aria-hidden="true"></span><span class="moment-title">Time</span></button></div>
+       </div>
+       <div class="moment-frame moment-distance" style="--x:77%;--y:43%;--z:36px;--rx:-6deg;--ry:-13deg;--rz:9deg;--delay:.7s;--bob:-4.6s">
+         <div class="memory-bob"><button class="moment-photo" data-memory="2" aria-label="Open Distance"><span class="photo-tile" data-photo="101824" aria-hidden="true"></span><span class="moment-title">Distance</span></button></div>
+       </div>
+     </div>
+   </div>
+   <p class="memory-instruction">Tap a drifting photograph to open its message and explore the memories.</p>
+   <button class="primary small" data-next>Beyond this orbit <span aria-hidden="true">✧</span></button>
+ </div>
+</section>
+
+<section class="scene" id="scene-3" aria-labelledby="title-3" hidden>
+ <div class="chapter-content scene-content">
+   <div class="heading"><p class="eyebrow">ALTERNATE REALITIES</p><h2 id="title-3" tabindex="-1">In every possible <em>world.</em></h2><p>Imagine a few different universes. Each holds a different wish for the year ahead.</p></div>
+   <div class="worlds">
+    <button class="world selected" data-world="0"><span class="world-orb violet"><span></span></span><span>World of peace</span></button>
+    <button class="world" data-world="1"><span class="world-orb gold"><span></span></span><span>World of wonder</span></button>
+    <button class="world" data-world="2"><span class="world-orb teal"><span></span></span><span>World of courage</span></button>
+   </div>
+   <div class="world-message world-personal" aria-live="polite">
+     <div class="world-photo-frame"><img id="world-photo" src="assets/jens/101457.webp" alt="A photograph of Jens" decoding="async"></div>
+     <div class="world-message-copy"><p class="eyebrow" id="world-label">A WORLD OF PEACE</p><p id="world-text">In this universe, life is a little gentler with you. May you find quiet mornings, lighter days, and a place where you can simply be.</p></div>
+   </div>
+   <button class="primary small" data-next>One more wish <span aria-hidden="true">✧</span></button>
+ </div>
+</section>
+
+<section class="scene" id="scene-4" aria-labelledby="title-4" hidden>
+ <div class="chapter-content scene-content cake-chapter">
+  <div class="heading"><p class="eyebrow">A BIRTHDAY RITUAL</p><h2 id="title-4" tabindex="-1">Make a <em>wish, Jens.</em></h2><p id="cake-instruction">Close your eyes and make a wish. Enable your microphone, then gently blow toward it to put out the candles.</p></div>
+  <div class="cake-space" aria-label="Birthday cake with five candles">
+    <div class="cake-halo"></div><div class="cake">
+      <div class="candles" id="candles"></div>
+      <div class="cake-top"></div><div class="cake-body"><div class="cake-drip"></div><div class="cake-stars">✧ &nbsp; · &nbsp; ✦ &nbsp; · &nbsp; ✧</div></div><div class="cake-base"></div>
+    </div>
+    <div class="cake-plate"></div>
+  </div>
+  <p class="cake-status" id="cake-status" aria-live="polite">5 candles waiting for your wish.</p>
+  <div class="microphone-area">
+    <button class="primary mic-btn" id="mic-toggle" aria-pressed="false"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="12" rx="3"/><path d="M5.5 10.5v1.2a6.5 6.5 0 0 0 13 0v-1.2M12 18.2v3.3M9 21.5h6"/></svg><span id="mic-button-label">Enable microphone</span></button>
+    <div class="mic-feedback" id="mic-feedback" hidden>
+      <div class="mic-meter" id="mic-meter" aria-hidden="true"><div id="mic-level"></div></div>
+    </div>
+    <p id="mic-status" class="quiet" role="status" aria-live="polite">Your microphone is used only here on your device.</p>
+  </div>
+  <div class="cake-actions"><button class="secondary" id="blow-all">Blow out candles manually</button><button class="primary small" data-next id="cake-next" disabled>Carry your wish onward <span aria-hidden="true">✧</span></button></div>
+ </div>
+</section>
+
+<section class="scene" id="scene-5" aria-labelledby="title-5" hidden>
+ <div class="chapter-content scene-content letter-chapter">
+  <div class="heading"><p class="eyebrow">A LETTER FROM EARTH</p><h2 id="title-5" tabindex="-1">A few words <em>for you.</em></h2></div>
+  <button class="envelope" id="envelope" aria-label="Open the letter"><div class="envelope-back"></div><div class="envelope-fold"></div><div class="seal">✦</div><span>FOR JENS</span></button>
+  <p id="letter-prompt" class="quiet">Tap the seal to open.</p>
+  <article class="letter" id="letter" hidden>
+    <span class="letter-symbol">✧</span><h3>Dear Jens,</h3>
+    <p>Happy birthday.</p>
+    <p>Life takes us in different directions, and not every chapter is meant to be a forever one. But that doesn't make the pages that came before any less meaningful.</p>
+    <p>Today, I just want to celebrate you. I hope the year ahead is kind to you, that it brings you closer to the things you dream of, and that you find happiness in places you never expected.</p>
+    <p>No expectations, no hidden meaning. Just a quiet wish from someone who hopes good things find their way to you.</p>
+    <p>May this next chapter be a beautiful one.</p>
+    <p class="signature">Happy birthday, Jens. <span>✦</span></p>
+  </article>
+  <button class="primary small" data-next id="letter-next" disabled>To the next chapter <span aria-hidden="true">✧</span></button>
+ </div>
+</section>
+
+<section class="scene" id="scene-6" aria-labelledby="title-6" hidden>
+ <div class="chapter-content scene-content capsule-chapter">
+  <div class="heading"><p class="eyebrow">A MESSAGE TO THE FUTURE</p><h2 id="title-6" tabindex="-1">To the next <em>you.</em></h2><p>Before you leave this little universe, write one hope for the person you will be on your next birthday.</p></div>
+  <div class="capsule">
+    <div id="capsule-editor">
+      <div class="capsule-globe" aria-hidden="true"><span>✧</span></div>
+      <label for="future-note">Dear future Jens,</label>
+      <textarea id="future-note" maxlength="1000" rows="4" placeholder="A hope, a promise, a little reminder…"></textarea>
+      <p class="quiet">Your note stays in this browser. It is not uploaded.</p>
+      <div class="capsule-actions"><button class="primary small" id="seal-note" type="button">Save my time capsule <span aria-hidden="true">✧</span></button></div>
+    </div>
+    <div id="capsule-sealed" class="capsule-sealed" hidden>
+      <div class="sealed-envelope" aria-hidden="true"><span>✦</span></div>
+      <h3>Your letter is sealed.</h3>
+      <p>One little hope for the person you will become.</p>
+      <div class="capsule-actions"><button class="primary small" id="download-note" type="button">Download keepsake (PDF) <span aria-hidden="true">✧</span></button><button class="text-btn" id="edit-note" type="button">Edit my letter</button></div>
+    </div>
+    <p id="capsule-status" class="quiet" role="status"></p>
+  </div>
+  <button class="primary small" data-next>Watch the stars align <span aria-hidden="true">✧</span></button>
+ </div>
+</section>
+
+<section class="scene" id="scene-7" aria-labelledby="title-7" hidden>
+ <div class="final-halo"></div>
+ <div class="chapter-content scene-content finale">
+   <div class="final-photo-reveal"><div class="final-portrait-ring"><img src="assets/jens/101053.webp" alt="A smiling portrait of Jens" decoding="async" loading="lazy"></div><span class="final-portrait-star" aria-hidden="true">✦</span></div>
+   <p class="eyebrow">AND ON THIS DAY, THE UNIVERSE CELEBRATES YOU.</p>
+   <h2 id="title-7" tabindex="-1">Happy birthday,<br><em>Jens.</em></h2>
+   <p>Wherever life takes you, I hope the sky is always a little brighter.</p>
+   <p class="final-note">Here's to another beautiful orbit around the sun.</p>
+   <button class="primary small" id="celebrate">One last celebration <span aria-hidden="true">✧</span></button>
+   <button class="text-btn" id="restart">Return to the beginning</button>
+ </div>
+</section>
+</main>
+<div id="celebration" aria-hidden="true"></div>
+<div id="space-warp" hidden>
+  <div class="voyage-backdrop" aria-hidden="true"></div>
+  <div class="voyage-vignette" aria-hidden="true"></div>
+  <canvas id="voyage-canvas" aria-hidden="true"></canvas>
+  <button class="skip-voyage" type="button" hidden>Skip journey</button>
+</div>
+<div id="photo-flight" hidden>
+  <div class="photo-voyage-backdrop" aria-hidden="true"></div>
+  <div class="photo-voyage-vignette" aria-hidden="true"></div>
+  <div class="photo-voyage-viewport" aria-hidden="true"><div class="photo-voyage-world"></div></div>
+  <button class="skip-voyage photo-flight-skip" type="button">Skip journey</button>
+</div>
+<div id="planet-flight" hidden>
+  <div class="planet-voyage-backdrop" aria-hidden="true"></div>
+  <div class="planet-voyage-vignette" aria-hidden="true"></div>
+  <div class="planet-voyage-viewport" aria-hidden="true"><div class="planet-voyage-world"></div></div>
+  <button class="skip-voyage planet-flight-skip" type="button">Skip journey</button>
+</div>
+<div id="capsule-launch" hidden>
+  <div class="launch-sky" aria-hidden="true"></div>
+  <div class="launch-destination" aria-hidden="true"><span>✦</span></div>
+  <div class="launch-assembly" aria-hidden="true">
+    <div class="launch-envelope-back"></div>
+    <div class="launch-paper"><p class="launch-note-heading">Dear future Jens,</p><p class="launch-note-text"></p><span class="launch-paper-star">✧</span></div>
+    <div class="launch-envelope-front"></div>
+    <div class="launch-envelope-flap"></div>
+    <div class="launch-wax">✦</div>
+  </div>
+  <div class="launch-sparkles" aria-hidden="true">
+    <span style="--x:51%;--y:49%;--d:1.8s;--s:10px">✦</span><span style="--x:53%;--y:45%;--d:1.95s;--s:7px">·</span>
+    <span style="--x:55%;--y:41%;--d:2.15s;--s:13px">✧</span><span style="--x:57%;--y:38%;--d:2.35s;--s:9px">✦</span>
+    <span style="--x:59%;--y:34%;--d:2.55s;--s:7px">·</span><span style="--x:62%;--y:28%;--d:2.95s;--s:16px">✧</span>
+    <span style="--x:65%;--y:24%;--d:3.02s;--s:12px">✦</span><span style="--x:59%;--y:22%;--d:3.11s;--s:8px">·</span>
+    <span style="--x:67%;--y:30%;--d:3.07s;--s:10px">✦</span><span style="--x:57%;--y:29%;--d:3.14s;--s:9px">✧</span>
+  </div>
+  <button class="skip-voyage capsule-launch-skip" type="button">Skip animation</button>
+</div>
+<dialog id="wish-dialog" class="wish-dialog" aria-labelledby="wish-title" aria-describedby="wish-text">
+  <div class="wish-dialog-content">
+    <span class="wish-ornament" aria-hidden="true">✧</span>
+    <h2 id="wish-title">A wish for you</h2>
+    <p id="wish-text"></p>
+    <button type="button" class="primary small" id="wish-return">Explore another star <span aria-hidden="true">✧</span></button>
+    <button type="button" class="text-btn" id="wish-onward" hidden>Continue your journey</button>
+  </div>
+</dialog>
+<dialog id="photo-gallery-dialog" class="photo-gallery-dialog" aria-labelledby="photo-gallery-dialog-title">
+ <div class="photo-gallery-dialog-panel">
+  <h2 class="visually-hidden" id="photo-gallery-dialog-title">Photograph of Jens</h2>
+  <button type="button" class="photo-viewer-close" id="photo-viewer-close" aria-label="Close photograph">×</button>
+  <div class="photo-viewer-polaroid"><img id="photo-viewer-image" alt="Photograph of Jens" decoding="async"><div class="photo-viewer-controls"><button type="button" class="memory-gallery-control" id="photo-viewer-previous" aria-label="Previous photograph">‹</button><span id="photo-viewer-count" class="memory-gallery-count" aria-live="polite"></span><button type="button" class="memory-gallery-control" id="photo-viewer-next" aria-label="Next photograph">›</button></div></div>
+ </div>
+</dialog>
+<dialog id="memory-dialog" class="memory-dialog" aria-labelledby="memory-dialog-title" aria-describedby="memory-dialog-text">
+  <div id="memory-dialog-panel" class="memory-dialog-panel">
+    <div class="memory-dialog-polaroid"><img class="memory-full-photo" id="memory-dialog-photo" src="assets/jens/101510.webp" alt="A photograph of Jens" decoding="async"><span class="moment-title" id="memory-dialog-caption">Light</span></div>
+    <div class="memory-dialog-copy"><p class="eyebrow">A MOMENT IN ORBIT</p><h2 id="memory-dialog-title">Light</h2><p id="memory-dialog-text"></p><div class="memory-gallery-nav" aria-label="Browse this collection"><button type="button" class="memory-gallery-control" id="memory-previous" aria-label="Previous photo">‹</button><span class="memory-gallery-count" id="memory-gallery-count" aria-live="polite">1 / 15</span><button type="button" class="memory-gallery-control" id="memory-next" aria-label="Next photo">›</button></div><button type="button" class="primary small" id="memory-return">Return to the photographs <span aria-hidden="true">✧</span></button></div>
+  </div>
+</dialog>
+<audio id="capsule-chime" src="assets/capsule-chime.mp3" preload="auto"></audio>
+<audio id="music" src="assets/starlight.mp3" loop preload="none"></audio>
+<script src="breath.js"></script>
+<script src="warp.js"></script>
+<script src="photo-collection.js"></script>
+<script src="photo-gallery.js?v=16"></script>
+<script src="photo-flight.js"></script>
+<script src="planet-flight.js"></script>
+<script src="capsule-pdf.js"></script>
+<script src="capsule-launch.js"></script>
+<script src="app.js?v=16"></script>
+</body>
+</html>
